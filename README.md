@@ -49,7 +49,7 @@ So I combined **data-quality analysis with procurement analytics**.
 
 ## 📸 Dashboard
 
-![ERP Data Quality Dashboard](./screenshots/erp_data_quality_dashboard.png)
+![ERP Data Quality Dashboard](./erp_data_quality_dashboard.png)
 
 The dashboard brings vendor volume, purchase-order volume, spend and data-quality exceptions into one view.
 
@@ -64,13 +64,13 @@ I created repeatable checks for:
 - Possible duplicate vendor names
 - Tax ID completeness
 
-![Data Quality Issues](./screenshots/data_quality_issues.png)
+![Data Quality Issues](./data_quality_issues.png)
 
 This taught me that data quality should be measured explicitly. A table can look fine at first glance while still containing issues that can affect downstream processes.
 
 ## 💰 Procurement analysis
 
-![Procurement Spend](./screenshots/procurement_spend_by_category.png)
+![Procurement Spend](./procurement_spend_by_category.png)
 
 I also analyzed purchase orders to understand spending by category and business unit.
 
@@ -164,16 +164,7 @@ If I continued developing this project, I would connect it to a real SQL databas
 
 I wanted to show that I can do more than write code or make charts.
 
-I can:
 
-**understand a business problem → work carefully with data → identify quality issues → analyze the information → communicate the findings → and suggest what the business should do next.**
 
-That is the kind of practical experience I want to develop in an IT, data, business-informatics or ERP environment.
 
-## 👨‍💻 About me
 
-I'm building my portfolio around practical projects that combine **data analysis, data quality, business processes and technology**.
-
-**LinkedIn:** `YOUR_LINKEDIN_URL`
-
-**GitHub:** `YOUR_GITHUB_URL`
